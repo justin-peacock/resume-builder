@@ -20,7 +20,7 @@ Senior developer with more than 20 years of web development experience, includin
 *October 2024–Present*<br>
 NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Observatory web team
 
-* One of two senior developers on the team and lead developer for [science.data.nasa.gov](https://science.data.nasa.gov), the Science Mission Directorate's data portal, built on Drupal. Own code review, releases and deployments; cut more than 40 production releases in 2026 and moved the site to a two-week release cadence.
+* Lead developer for [science.data.nasa.gov](https://science.data.nasa.gov), the Science Mission Directorate's data portal, built on Drupal. Own code review, releases and deployments; cut more than 40 production releases in 2026 and moved the site to a two-week release cadence.
 * Ran a Lighthouse and accessibility audit of the portal and worked through it: closed all 18 tracked Section 508 failures, raised accessibility scores to 100 on all seven audited pages, and cut total page weight from 35.9 MB to 9.4 MB (74%).
 * Reduced open SEO issues from 11 to 1 with canonical URLs, an XML sitemap, meta and social tags, and structured data for articles, events and datasets.
 * Keep Science Data, Planetary Data and the Earth Observatory's science results portal (ESRRP) patched against Drupal core and PHP security advisories, usually the day they are published. Took Planetary Data's dependency audit from 66 advisories to 0.
