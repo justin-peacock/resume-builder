@@ -12,7 +12,13 @@ Senior developer with more than 20 years of web development experience, includin
 
 ### Skills & Technologies
 
-`Drupal 10/11` `WordPress` `PHP` `JavaScript` `HTML5` `CSS3` `SCSS` `MySQL/MariaDB` `Section 508` `WCAG` `USWDS` `Horizon Design System` `Twig` `Single Directory Components` `Gutenberg` `Advanced Custom Fields` `Gravity Forms` `React.js` `Astro` `Tailwind CSS` `Bootstrap` `Git` `GitHub Actions` `Bitbucket` `Jira` `CI/CD` `Behat` `PHPCS` `PHPStan` `Lighthouse` `axe-core` `Docker` `DDEV` `Composer` `Drush` `WP-CLI` `NGINX` `Apache` `Ubuntu` `AWS` `DigitalOcean` `Cloudflare` `Coolify` `Figma` `Photoshop` `Illustrator` `Google Analytics` `UI/UX`
+**CMS**: `Drupal 10/11` `WordPress` `Twig` `Single Directory Components` `Gutenberg` `Advanced Custom Fields` `Gravity Forms`<br>
+**Front end**: `JavaScript` `React.js` `HTML5` `CSS3` `SCSS` `Tailwind CSS` `Bootstrap` `USWDS` `Horizon Design System` `Storybook`<br>
+**Accessibility & SEO**: `Section 508` `WCAG` `axe-core` `Lighthouse` `Schema.org`<br>
+**Back end**: `PHP` `MySQL/MariaDB` `Composer` `Drush` `WP-CLI` `Apache Solr` `Node.js`<br>
+**Testing & CI/CD**: `Behat` `PHPCS` `PHPStan` `GitHub Actions` `Git` `Bitbucket` `Jira`<br>
+**Infrastructure**: `Docker` `DDEV` `NGINX` `Apache` `Ubuntu` `AWS` `DigitalOcean` `Cloudflare` `SAML / NASA Launchpad`<br>
+**Design**: `Figma` `Photoshop` `Illustrator` `Google Analytics`
 
 ### Professional Experience
 
