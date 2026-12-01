@@ -11,7 +11,7 @@ This project provides a simple way to generate a resume in PDF format from a Mar
 ## Prerequisites
 
 - Node.js
-- npm (Node Package Manager)
+- Yarn (v1)
 
 ## Setup
 
@@ -23,7 +23,7 @@ This project provides a simple way to generate a resume in PDF format from a Mar
 
 2. Install the dependencies:
     ```sh
-    npm install
+    yarn install
     ```
 
 ## Usage
@@ -32,10 +32,14 @@ This project provides a simple way to generate a resume in PDF format from a Mar
 
 2. Run the script to generate the PDF:
     ```sh
-    node generate-pdf.js
+    yarn build
     ```
 
-3. The generated `resume.pdf` will be saved in the project directory.
+3. The generated `index.html` and `resume.pdf` will be saved in the project directory.
+
+## Automatic builds
+
+The `Build resume` GitHub Action runs on every push to `main` that changes `resume.md`, `style.css`, `generate-pdf.js` or the dependencies. It regenerates `index.html` and `resume.pdf` and commits them back to `main`, so you only need to edit the Markdown. It can also be run by hand from the Actions tab.
 
 ## Files
 
