@@ -63,8 +63,6 @@ NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Obser
 
 ### Notable Projects
 
-* [**The Walt Disney Company**](https://thewaltdisneycompany.com/)<br>
-Developed the company's corporate WordPress site and custom theme with Disney's design team. Still in use today.
 * [**M3 Chiropractic & Sports Medicine**](https://m3chiro.com/)<br>
 Built a responsive WordPress site with a designer, handled the photography and content, and tuned the site for search and speed.
 * [**The Great Unknown Productions**](https://thegreatunknownproductions.com/)<br>
@@ -75,8 +73,6 @@ Moved the site from an old domain to a new brand on a custom WordPress theme bui
 Worked with a design agency on a full brand refresh, moved media to a CDN, and rebuilt the site with WordPress blocks.
 * [**Westside Atlanta Charter School**](https://wacs.us/)<br>
 Set up an easy-to-manage school website with custom post types for events and news, designed to meet accessibility standards for schools.
-* [**Markdown to Resume (this resume)**](https://github.com/justin-peacock/resume-builder)<br>
-A small tool that turns this resume from a Markdown file into a web page and PDF, rebuilt automatically by GitHub Actions on every change.
 
 <div class="hide-for-pdf">
 	<a href="./resume.pdf" class="button">Download Resume</a>
