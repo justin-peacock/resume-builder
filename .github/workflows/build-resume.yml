@@ -16,15 +16,19 @@ on:
 permissions:
   contents: write
 
+# A newer push makes an older build pointless, so let the newest run win.
 concurrency:
   group: build-resume
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Full history, so the rebase before pushing always finds a common base.
+          fetch-depth: 0
 
       - uses: actions/setup-node@v5
         with:
@@ -51,4 +55,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: regenerate resume"
-          git push
+          # The branch may have moved while this run was building (for example,
+          # two PRs merged back to back). Replay the generated commit on top of it.
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
