@@ -40,14 +40,6 @@ NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Obser
 
 ### Independent and Contract Work
 
-**Super Rad, Kathleen, GA** | Lead Developer<br>
-*June 2022–Present (own web agency, run alongside full-time work)*
-
-* Host and maintain about 40 client websites, most of them WordPress, on a managed hosting plan billed by monthly subscription.
-* Moving the client sites off a RunCloud control panel onto self-hosted Coolify, using a containerized WordPress starter (Bedrock, Docker, FrankenPHP) that new and migrated sites share. Cut the legacy servers from six to three in 2026.
-* Automated routine upkeep across the sites: scheduled rebuilds and plugin reports, database backup checks, and health checks monitored with Uptime Kuma.
-* Rebuilt more than a dozen brochure sites as static Astro sites on Cloudflare Workers, which retired their WordPress servers and plugin maintenance.
-
 **Sixteenbit, Freelance** | Owner<br>
 *May 2002–June 2022 (freelance studio, run alongside full-time work from 2012)*
 
@@ -70,7 +62,7 @@ Developed the company's corporate WordPress site and custom theme with Disney's 
 * [**M3 Chiropractic & Sports Medicine**](https://m3chiro.com/)<br>
 Built a responsive WordPress site with a designer, handled the photography and content, and tuned the site for search and speed.
 * [**The Great Unknown Productions**](https://thegreatunknownproductions.com/)<br>
-Developed a media-rich website for Brie Larson's production company, maintained it for years, and later rebuilt it as a fast static site.
+Developed a media-rich website for Brie Larson's production company, and maintained it for years.
 * [**Punctuation**](https://punctuation.com/)<br>
 Moved the site from an old domain to a new brand on a custom WordPress theme built for search and speed, with little loss in search rankings.
 * [**Monday Night Brewing**](https://mondaynightbrewing.com/)<br>
