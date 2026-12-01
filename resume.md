@@ -8,40 +8,39 @@
 
 ### Professional Summary
 
-Senior developer with more than 20 years of web development experience, including over two years supporting NASA at Goddard Space Flight Center through SSAI. Leads development of NASA's Science Data Portal and works on the Earthdata and Earth Observatory sites, with a focus on Section 508 accessibility, prompt security patching and frequent, low-risk releases. Deep background in Drupal and WordPress, front-end development, and the CI, hosting and deployment work that keeps sites running.
+Senior developer with more than 20 years of web development experience, including over two years supporting NASA Goddard Space Flight Center through SSAI. Leads development of NASA's Science Data Portal and works on Earthdata and other Earth science sites, with a focus on Section 508 accessibility, prompt security patching and frequent, low-risk releases. Deep background in Drupal and WordPress, front-end development, and the CI, hosting and deployment work that keeps sites running.
 
 ### Skills & Technologies
 
 **CMS**: `Drupal 10/11` `WordPress` `Payload CMS` `Twig` `Single Directory Components` `Gutenberg` `Advanced Custom Fields` `Gravity Forms`<br>
-**Front end**: `JavaScript` `React.js` `Next.js` `HTML5` `CSS3` `SCSS` `Tailwind CSS` `Bootstrap` `USWDS` `Horizon Design System` `Storybook`<br>
-**Accessibility & SEO**: `Section 508` `WCAG` `axe-core` `Lighthouse` `Schema.org`<br>
-**Back end**: `PHP` `MySQL/MariaDB` `Composer` `Drush` `WP-CLI` `Apache Solr` `Node.js`<br>
+**Front end**: `JavaScript` `TypeScript` `React.js` `Next.js` `HTML5` `CSS3` `SCSS` `Tailwind CSS` `Bootstrap` `USWDS` `Horizon Design System` `Storybook`<br>
+**Accessibility & SEO**: `Section 508` `WCAG` `axe-core` `Lighthouse` `Schema.org` `Google Analytics`<br>
+**Back end**: `PHP` `MySQL/MariaDB` `PostgreSQL` `Composer` `Drush` `WP-CLI` `Apache Solr` `Node.js`<br>
 **Testing & CI/CD**: `Behat` `PHPCS` `PHPStan` `GitHub Actions` `Git` `Bitbucket` `Jira`<br>
 **Infrastructure**: `Docker` `DDEV` `NGINX` `Apache` `Ubuntu` `AWS` `DigitalOcean` `Cloudflare` `SAML / NASA Launchpad`<br>
-**Design**: `Figma` `Photoshop` `Illustrator` `Google Analytics`
+**Design**: `Figma` `Photoshop` `Illustrator`
 
 ### Professional Experience
 
 **Science Systems and Applications, Inc. (SSAI), Remote** | Senior Developer<br>
 *October 2024–Present*<br>
-NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Observatory web team
+NASA Goddard Space Flight Center: Earthdata and Science Data Portal web team
 
 * Lead developer for [science.data.nasa.gov](https://science.data.nasa.gov), the Science Mission Directorate's data portal, built on Drupal. Own code review, releases and deployments; cut more than 40 production releases in 2026 and moved the site to a two-week release cadence.
 * Ran a Lighthouse and accessibility audit of the portal and worked through it: closed all 18 tracked Section 508 failures, raised accessibility scores to 100 on all seven audited pages, and cut total page weight from 35.9 MB to 9.4 MB (74%).
 * Reduced open SEO issues from 11 to 1 with canonical URLs, an XML sitemap, meta and social tags, and structured data for articles, events and datasets.
-* Keep Science Data, Planetary Data and the Earth Observatory's science results portal (ESRRP) patched against Drupal core and PHP security advisories, usually the day they are published. Took Planetary Data's dependency audit from 66 advisories to 0.
-* Led the Drupal 11 and PHP 8.4 upgrade of Science Data and wrote the migration that merges Planetary Data into it.
+* Keep Science Data, Planetary Data and the ESRRP science results reporting portal patched against Drupal core and PHP security advisories, usually the day they are published. Took Planetary Data's dependency audit from 66 advisories to 0.
+* Shipped the Drupal 11 and PHP 8.4 upgrade of Science Data, and wrote the migration that merges Planetary Data into it.
 * Covered the team's DevOps work before a dedicated DevOps engineer was hired: wrote `dd`, a command-line tool for local Docker and Drupal development now used on three NASA sites; moved the dev and production deploy scripts onto it; fixed Docker builds on FIPS-enabled hosts; and set up CI checks (PHPCS, Behat, PHPStan) and deploy notifications.
 * Created shared Drupal components used across team sites (media gallery, hero, share tools, icon library) and contribute to NASA's Horizon Design System, including its v1.0 accessibility testing guide.
 * On Earthdata, added BibTeX export for publications and fixed revision history and content moderation views.
-* Merged about 270 pull requests across ten repositories in 2026 and mentor a junior developer through code review.
+* Merged 270+ pull requests across ten repositories in 2026 and mentor a junior developer in code review.
 
 **Ellucian, Remote** | Senior Front End Developer<br>
 *November 2012–June 2024*
 
-* Turned design mockups into custom WordPress themes for 15 large multisite builds, and designed several of them.
-* Maintained and improved 30+ client websites, including ADA accessibility work that helped win contract renewals.
-* Coded responsive email templates for company newsletters.
+* Turned design mockups into custom WordPress themes for 15 large multisite builds and designed several.
+* Maintained and improved 30+ college and university websites, including ADA accessibility work that helped win contract renewals.
 * Led the migration of 15+ websites, including a major upgrade from Drupal 7 to Drupal 9, with content carried over intact and little downtime.
 
 ### Independent and Contract Work
@@ -50,7 +49,6 @@ NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Obser
 *May 2002–June 2022 (freelance studio, run alongside full-time work from 2012)*
 
 * Delivered 50+ responsive websites with attention to usability and accessibility.
-* Provided web development, graphic design and social media management for a wide range of small business clients.
 * Created reusable HTML/CSS frameworks that sped up builds for client websites and web apps.
 * Converted 40+ designs into custom WordPress themes built to each client's specifications, which brought steady repeat business.
 
@@ -64,11 +62,11 @@ NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Obser
 ### Notable Projects
 
 * [**M3 Chiropractic & Sports Medicine**](https://m3chiro.com/)<br>
-Built a responsive WordPress site with a designer, handled the photography and content, and tuned the site for search and speed.
+Built a responsive WordPress site with a designer, handled photography and content, and tuned it for search and speed.
 * [**The Great Unknown Productions**](https://thegreatunknownproductions.com/)<br>
 Developed a media-rich website for Brie Larson's production company, and maintained it for years.
 * [**Punctuation**](https://punctuation.com/)<br>
-Moved the site from an old domain to a new brand on a custom WordPress theme built for search and speed, with little loss in search rankings.
+Moved the site from an old domain to a new brand on a new custom WordPress theme, keeping its search rankings nearly intact.
 * [**Monday Night Brewing**](https://mondaynightbrewing.com/)<br>
 Worked with a design agency on a full brand refresh, moved media to a CDN, and rebuilt the site with WordPress blocks.
 * [**New Era Land**](https://neweraland.com/)<br>
