@@ -2,7 +2,7 @@
 
 ## Senior Developer
 
-**Email**: [justin@sixteenbit.com]( mailto:justin@sixteenbit.com) | **Phone**: (478) 442-0501<br>
+**Email**: [justin@sixteenbit.com](mailto:justin@sixteenbit.com)<br>
 **Website**: [sixteenbit.com](https://sixteenbit.com) | **LinkedIn**: [linkedin.com/in/justin-peacock](https://www.linkedin.com/in/justin-peacock)<br>
 **Location**: Kathleen, GA
 
