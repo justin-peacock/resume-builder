@@ -12,8 +12,8 @@ Senior developer with more than 20 years of web development experience, includin
 
 ### Skills & Technologies
 
-**CMS**: `Drupal 10/11` `WordPress` `Twig` `Single Directory Components` `Gutenberg` `Advanced Custom Fields` `Gravity Forms`<br>
-**Front end**: `JavaScript` `React.js` `HTML5` `CSS3` `SCSS` `Tailwind CSS` `Bootstrap` `USWDS` `Horizon Design System` `Storybook`<br>
+**CMS**: `Drupal 10/11` `WordPress` `Payload CMS` `Twig` `Single Directory Components` `Gutenberg` `Advanced Custom Fields` `Gravity Forms`<br>
+**Front end**: `JavaScript` `React.js` `Next.js` `HTML5` `CSS3` `SCSS` `Tailwind CSS` `Bootstrap` `USWDS` `Horizon Design System` `Storybook`<br>
 **Accessibility & SEO**: `Section 508` `WCAG` `axe-core` `Lighthouse` `Schema.org`<br>
 **Back end**: `PHP` `MySQL/MariaDB` `Composer` `Drush` `WP-CLI` `Apache Solr` `Node.js`<br>
 **Testing & CI/CD**: `Behat` `PHPCS` `PHPStan` `GitHub Actions` `Git` `Bitbucket` `Jira`<br>
@@ -71,8 +71,10 @@ Developed a media-rich website for Brie Larson's production company, and maintai
 Moved the site from an old domain to a new brand on a custom WordPress theme built for search and speed, with little loss in search rankings.
 * [**Monday Night Brewing**](https://mondaynightbrewing.com/)<br>
 Worked with a design agency on a full brand refresh, moved media to a CDN, and rebuilt the site with WordPress blocks.
-* [**Westside Atlanta Charter School**](https://wacs.us/)<br>
-Set up an easy-to-manage school website with custom post types for events and news, designed to meet accessibility standards for schools.
+* [**New Era Land**](https://neweraland.com/)<br>
+Rebuilt a Georgia land brokerage's WordPress site on Payload CMS and Next.js: moved 260+ listings with redirects from the old URLs, and added listing maps, video tours, printable listing packets and a Land.com listing feed.
+* [**SitterTree**](https://sittertree.com/)<br>
+Moved a babysitting and nanny marketplace to headless WordPress with a Next.js front end, including city and state landing pages with live sitter and job counts, released one service at a time for search.
 
 <div class="hide-for-pdf">
 	<a href="./resume.pdf" class="button">Download Resume</a>
