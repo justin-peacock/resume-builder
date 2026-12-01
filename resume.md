@@ -57,16 +57,16 @@ NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Obser
 * Converted 40+ designs into custom WordPress themes built to each client's specifications, which brought steady repeat business.
 
 **Disney Interactive, Remote** | Senior Front End Developer<br>
-*November 2015–March 2017*
+*November 2015–March 2017 (contract through Sixteenbit)*
 
-* Built The Walt Disney Company's corporate website on WordPress with a custom theme, working with Disney's design team on design and functional requirements, and delivered it on schedule.
-* Handled the build independently from design to launch, which led to follow-on work adapting the same theme for other Disney sites.
-* Wrote custom plugins that connect customer APIs to the site.
+* Built two WordPress websites for Disney that are still in use today, including The Walt Disney Company's corporate site.
+* Worked with Disney's design team on design and functional requirements, handled development independently from design to launch, and delivered on schedule.
+* Wrote custom plugins that connect customer APIs to the sites.
 
 ### Notable Projects
 
 * [**The Walt Disney Company**](https://thewaltdisneycompany.com/)<br>
-Front-end lead for the company's WordPress site and custom theme, built with Disney's design team to strict design and functional requirements.
+Developed the company's corporate WordPress site and custom theme with Disney's design team. Still in use today.
 * [**M3 Chiropractic & Sports Medicine**](https://m3chiro.com/)<br>
 Built a responsive WordPress site with a designer, handled the photography and content, and tuned the site for search and speed.
 * [**The Great Unknown Productions**](https://thegreatunknownproductions.com/)<br>
