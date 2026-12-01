@@ -11,7 +11,6 @@
   "description": "",
   "dependencies": {
     "@fontsource/ia-writer-quattro": "^5.0.11",
-    "highlight.js": "^11.10.0",
     "markdown-it": "^14.3.3",
     "puppeteer": "^25.19.0"
   }
