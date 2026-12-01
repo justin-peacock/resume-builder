@@ -12,7 +12,13 @@ Senior developer with more than 20 years of web development experience, includin
 
 ### Skills & Technologies
 
-`Drupal 10/11` `WordPress` `PHP` `JavaScript` `HTML5` `CSS3` `SCSS` `MySQL/MariaDB` `Section 508` `WCAG` `USWDS` `Horizon Design System` `Twig` `Single Directory Components` `Gutenberg` `Advanced Custom Fields` `Gravity Forms` `React.js` `Astro` `Tailwind CSS` `Bootstrap` `Git` `GitHub Actions` `Bitbucket` `Jira` `CI/CD` `Behat` `PHPCS` `PHPStan` `Lighthouse` `axe-core` `Docker` `DDEV` `Composer` `Drush` `WP-CLI` `NGINX` `Apache` `Ubuntu` `AWS` `DigitalOcean` `Cloudflare` `Coolify` `Figma` `Photoshop` `Illustrator` `Google Analytics` `UI/UX`
+**CMS**: `Drupal 10/11` `WordPress` `Payload CMS` `Twig` `Single Directory Components` `Gutenberg` `Advanced Custom Fields` `Gravity Forms`<br>
+**Front end**: `JavaScript` `React.js` `Next.js` `HTML5` `CSS3` `SCSS` `Tailwind CSS` `Bootstrap` `USWDS` `Horizon Design System` `Storybook`<br>
+**Accessibility & SEO**: `Section 508` `WCAG` `axe-core` `Lighthouse` `Schema.org`<br>
+**Back end**: `PHP` `MySQL/MariaDB` `Composer` `Drush` `WP-CLI` `Apache Solr` `Node.js`<br>
+**Testing & CI/CD**: `Behat` `PHPCS` `PHPStan` `GitHub Actions` `Git` `Bitbucket` `Jira`<br>
+**Infrastructure**: `Docker` `DDEV` `NGINX` `Apache` `Ubuntu` `AWS` `DigitalOcean` `Cloudflare` `SAML / NASA Launchpad`<br>
+**Design**: `Figma` `Photoshop` `Illustrator` `Google Analytics`
 
 ### Professional Experience
 
@@ -20,7 +26,7 @@ Senior developer with more than 20 years of web development experience, includin
 *October 2024–Present*<br>
 NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Observatory web team
 
-* One of two senior developers on the team and lead developer for [science.data.nasa.gov](https://science.data.nasa.gov), the Science Mission Directorate's data portal, built on Drupal. Own code review, releases and deployments; cut more than 40 production releases in 2026 and moved the site to a two-week release cadence.
+* Lead developer for [science.data.nasa.gov](https://science.data.nasa.gov), the Science Mission Directorate's data portal, built on Drupal. Own code review, releases and deployments; cut more than 40 production releases in 2026 and moved the site to a two-week release cadence.
 * Ran a Lighthouse and accessibility audit of the portal and worked through it: closed all 18 tracked Section 508 failures, raised accessibility scores to 100 on all seven audited pages, and cut total page weight from 35.9 MB to 9.4 MB (74%).
 * Reduced open SEO issues from 11 to 1 with canonical URLs, an XML sitemap, meta and social tags, and structured data for articles, events and datasets.
 * Keep Science Data, Planetary Data and the Earth Observatory's science results portal (ESRRP) patched against Drupal core and PHP security advisories, usually the day they are published. Took Planetary Data's dependency audit from 66 advisories to 0.
@@ -57,8 +63,6 @@ NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Obser
 
 ### Notable Projects
 
-* [**The Walt Disney Company**](https://thewaltdisneycompany.com/)<br>
-Developed the company's corporate WordPress site and custom theme with Disney's design team. Still in use today.
 * [**M3 Chiropractic & Sports Medicine**](https://m3chiro.com/)<br>
 Built a responsive WordPress site with a designer, handled the photography and content, and tuned the site for search and speed.
 * [**The Great Unknown Productions**](https://thegreatunknownproductions.com/)<br>
@@ -67,10 +71,10 @@ Developed a media-rich website for Brie Larson's production company, and maintai
 Moved the site from an old domain to a new brand on a custom WordPress theme built for search and speed, with little loss in search rankings.
 * [**Monday Night Brewing**](https://mondaynightbrewing.com/)<br>
 Worked with a design agency on a full brand refresh, moved media to a CDN, and rebuilt the site with WordPress blocks.
-* [**Westside Atlanta Charter School**](https://wacs.us/)<br>
-Set up an easy-to-manage school website with custom post types for events and news, designed to meet accessibility standards for schools.
-* [**Markdown to Resume (this resume)**](https://github.com/justin-peacock/resume-builder)<br>
-A small tool that turns this resume from a Markdown file into a web page and PDF, rebuilt automatically by GitHub Actions on every change.
+* [**New Era Land**](https://neweraland.com/)<br>
+Rebuilt a Georgia land brokerage's WordPress site on Payload CMS and Next.js: moved 260+ listings with redirects from the old URLs, and added listing maps, video tours, printable listing packets and a Land.com listing feed.
+* [**SitterTree**](https://sittertree.com/)<br>
+Moved a babysitting and nanny marketplace to headless WordPress with a Next.js front end, including city and state landing pages with live sitter and job counts, released one service at a time for search.
 
 <div class="hide-for-pdf">
 	<a href="./resume.pdf" class="button">Download Resume</a>

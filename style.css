@@ -96,6 +96,8 @@
 	border-radius: 3px;
 	color: var(--color-code-text);
 	font-size: 85%;
+	/* Keep multi-word skill tags on one line; rows wrap between tags. */
+	white-space: nowrap;
 }
 
 .markdown-body .button {
@@ -151,5 +153,36 @@
 
 	.markdown-body .hide-for-pdf {
 		display: none !important;
+	}
+
+	/* Slightly tighter spacing so the PDF fits on two pages. */
+	.markdown-body h3 {
+		margin-top: 14px;
+		margin-bottom: 8px;
+	}
+
+	.markdown-body ul {
+		margin-bottom: 0.6em;
+		line-height: 1.5;
+	}
+
+	.markdown-body p {
+		margin-bottom: 8px;
+	}
+
+	.markdown-body ul li {
+		margin-top: 0.1em;
+		margin-bottom: 0.1em;
+	}
+
+	/* Don't split a bullet or project entry across pages. */
+	.markdown-body li {
+		break-inside: avoid;
+	}
+
+	/* Keep section headings and job titles with the content below them. */
+	.markdown-body h3,
+	.markdown-body p {
+		break-after: avoid;
 	}
 }
