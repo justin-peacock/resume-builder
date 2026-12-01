@@ -8,6 +8,7 @@ on:
       - style.css
       - generate-pdf.js
       - package.json
+      - .nvmrc
       - yarn.lock
       - .github/workflows/build-resume.yml
   workflow_dispatch:
@@ -27,7 +28,7 @@ jobs:
 
       - uses: actions/setup-node@v5
         with:
-          node-version: 22
+          node-version-file: .nvmrc
           cache: yarn
 
       - name: Install dependencies
