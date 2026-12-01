@@ -59,7 +59,7 @@ NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Obser
 **Disney Interactive, Remote** | Senior Front End Developer<br>
 *November 2015–March 2017 (contract through Sixteenbit)*
 
-* Built two WordPress websites for Disney that are still in use today, including The Walt Disney Company's corporate site.
+* Built two WordPress websites for Disney: The Walt Disney Company's corporate site, which is still in use today, and the Disney Interactive site.
 * Worked with Disney's design team on design and functional requirements, handled development independently from design to launch, and delivered on schedule.
 * Wrote custom plugins that connect customer APIs to the sites.
 
