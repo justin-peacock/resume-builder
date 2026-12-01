@@ -127,6 +127,8 @@
 	border-radius: 3px;
 	color: var(--color-code-text);
 	font-size: 85%;
+	/* Keep multi-word skill tags on one line; rows wrap between tags. */
+	white-space: nowrap;
 }
 
 .markdown-body .button {
@@ -183,6 +185,37 @@
 	.markdown-body .hide-for-pdf {
 		display: none !important;
 	}
+
+	/* Slightly tighter spacing so the PDF fits on two pages. */
+	.markdown-body h3 {
+		margin-top: 14px;
+		margin-bottom: 8px;
+	}
+
+	.markdown-body ul {
+		margin-bottom: 0.6em;
+		line-height: 1.5;
+	}
+
+	.markdown-body p {
+		margin-bottom: 8px;
+	}
+
+	.markdown-body ul li {
+		margin-top: 0.1em;
+		margin-bottom: 0.1em;
+	}
+
+	/* Don't split a bullet or project entry across pages. */
+	.markdown-body li {
+		break-inside: avoid;
+	}
+
+	/* Keep section headings and job titles with the content below them. */
+	.markdown-body h3,
+	.markdown-body p {
+		break-after: avoid;
+	}
 }
 
         </style>
@@ -195,13 +228,19 @@
 <h3>Professional Summary</h3>
 <p>Senior developer with more than 20 years of web development experience, including over two years supporting NASA at Goddard Space Flight Center through SSAI. Leads development of NASA's Science Data Portal and works on the Earthdata and Earth Observatory sites, with a focus on Section 508 accessibility, prompt security patching and frequent, low-risk releases. Deep background in Drupal and WordPress, front-end development, and the CI, hosting and deployment work that keeps sites running.</p>
 <h3>Skills &amp; Technologies</h3>
-<p><code>Drupal 10/11</code> <code>WordPress</code> <code>PHP</code> <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code> <code>SCSS</code> <code>MySQL/MariaDB</code> <code>Section 508</code> <code>WCAG</code> <code>USWDS</code> <code>Horizon Design System</code> <code>Twig</code> <code>Single Directory Components</code> <code>Gutenberg</code> <code>Advanced Custom Fields</code> <code>Gravity Forms</code> <code>React.js</code> <code>Astro</code> <code>Tailwind CSS</code> <code>Bootstrap</code> <code>Git</code> <code>GitHub Actions</code> <code>Bitbucket</code> <code>Jira</code> <code>CI/CD</code> <code>Behat</code> <code>PHPCS</code> <code>PHPStan</code> <code>Lighthouse</code> <code>axe-core</code> <code>Docker</code> <code>DDEV</code> <code>Composer</code> <code>Drush</code> <code>WP-CLI</code> <code>NGINX</code> <code>Apache</code> <code>Ubuntu</code> <code>AWS</code> <code>DigitalOcean</code> <code>Cloudflare</code> <code>Coolify</code> <code>Figma</code> <code>Photoshop</code> <code>Illustrator</code> <code>Google Analytics</code> <code>UI/UX</code></p>
+<p><strong>CMS</strong>: <code>Drupal 10/11</code> <code>WordPress</code> <code>Payload CMS</code> <code>Twig</code> <code>Single Directory Components</code> <code>Gutenberg</code> <code>Advanced Custom Fields</code> <code>Gravity Forms</code><br>
+<strong>Front end</strong>: <code>JavaScript</code> <code>React.js</code> <code>Next.js</code> <code>HTML5</code> <code>CSS3</code> <code>SCSS</code> <code>Tailwind CSS</code> <code>Bootstrap</code> <code>USWDS</code> <code>Horizon Design System</code> <code>Storybook</code><br>
+<strong>Accessibility &amp; SEO</strong>: <code>Section 508</code> <code>WCAG</code> <code>axe-core</code> <code>Lighthouse</code> <code>Schema.org</code><br>
+<strong>Back end</strong>: <code>PHP</code> <code>MySQL/MariaDB</code> <code>Composer</code> <code>Drush</code> <code>WP-CLI</code> <code>Apache Solr</code> <code>Node.js</code><br>
+<strong>Testing &amp; CI/CD</strong>: <code>Behat</code> <code>PHPCS</code> <code>PHPStan</code> <code>GitHub Actions</code> <code>Git</code> <code>Bitbucket</code> <code>Jira</code><br>
+<strong>Infrastructure</strong>: <code>Docker</code> <code>DDEV</code> <code>NGINX</code> <code>Apache</code> <code>Ubuntu</code> <code>AWS</code> <code>DigitalOcean</code> <code>Cloudflare</code> <code>SAML / NASA Launchpad</code><br>
+<strong>Design</strong>: <code>Figma</code> <code>Photoshop</code> <code>Illustrator</code> <code>Google Analytics</code></p>
 <h3>Professional Experience</h3>
 <p><strong>Science Systems and Applications, Inc. (SSAI), Remote</strong> | Senior Developer<br>
 <em>October 2024–Present</em><br>
 NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Observatory web team</p>
 <ul>
-<li>One of two senior developers on the team and lead developer for <a href="https://science.data.nasa.gov">science.data.nasa.gov</a>, the Science Mission Directorate's data portal, built on Drupal. Own code review, releases and deployments; cut more than 40 production releases in 2026 and moved the site to a two-week release cadence.</li>
+<li>Lead developer for <a href="https://science.data.nasa.gov">science.data.nasa.gov</a>, the Science Mission Directorate's data portal, built on Drupal. Own code review, releases and deployments; cut more than 40 production releases in 2026 and moved the site to a two-week release cadence.</li>
 <li>Ran a Lighthouse and accessibility audit of the portal and worked through it: closed all 18 tracked Section 508 failures, raised accessibility scores to 100 on all seven audited pages, and cut total page weight from 35.9 MB to 9.4 MB (74%).</li>
 <li>Reduced open SEO issues from 11 to 1 with canonical URLs, an XML sitemap, meta and social tags, and structured data for articles, events and datasets.</li>
 <li>Keep Science Data, Planetary Data and the Earth Observatory's science results portal (ESRRP) patched against Drupal core and PHP security advisories, usually the day they are published. Took Planetary Data's dependency audit from 66 advisories to 0.</li>
@@ -237,8 +276,6 @@ NASA Goddard Space Flight Center: Earthdata, Science Data Portal and Earth Obser
 </ul>
 <h3>Notable Projects</h3>
 <ul>
-<li><a href="https://thewaltdisneycompany.com/"><strong>The Walt Disney Company</strong></a><br>
-Developed the company's corporate WordPress site and custom theme with Disney's design team. Still in use today.</li>
 <li><a href="https://m3chiro.com/"><strong>M3 Chiropractic &amp; Sports Medicine</strong></a><br>
 Built a responsive WordPress site with a designer, handled the photography and content, and tuned the site for search and speed.</li>
 <li><a href="https://thegreatunknownproductions.com/"><strong>The Great Unknown Productions</strong></a><br>
@@ -247,10 +284,10 @@ Developed a media-rich website for Brie Larson's production company, and maintai
 Moved the site from an old domain to a new brand on a custom WordPress theme built for search and speed, with little loss in search rankings.</li>
 <li><a href="https://mondaynightbrewing.com/"><strong>Monday Night Brewing</strong></a><br>
 Worked with a design agency on a full brand refresh, moved media to a CDN, and rebuilt the site with WordPress blocks.</li>
-<li><a href="https://wacs.us/"><strong>Westside Atlanta Charter School</strong></a><br>
-Set up an easy-to-manage school website with custom post types for events and news, designed to meet accessibility standards for schools.</li>
-<li><a href="https://github.com/justin-peacock/resume-builder"><strong>Markdown to Resume (this resume)</strong></a><br>
-A small tool that turns this resume from a Markdown file into a web page and PDF, rebuilt automatically by GitHub Actions on every change.</li>
+<li><a href="https://neweraland.com/"><strong>New Era Land</strong></a><br>
+Rebuilt a Georgia land brokerage's WordPress site on Payload CMS and Next.js: moved 260+ listings with redirects from the old URLs, and added listing maps, video tours, printable listing packets and a Land.com listing feed.</li>
+<li><a href="https://sittertree.com/"><strong>SitterTree</strong></a><br>
+Moved a babysitting and nanny marketplace to headless WordPress with a Next.js front end, including city and state landing pages with live sitter and job counts, released one service at a time for search.</li>
 </ul>
 <div class="hide-for-pdf">
 	<a href="./resume.pdf" class="button">Download Resume</a>
