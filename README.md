@@ -10,7 +10,7 @@ This project provides a simple way to generate a resume in PDF format from a Mar
 
 ## Prerequisites
 
-- Node.js
+- Node.js 24 (pinned in `.nvmrc`; run `nvm use`)
 - Yarn (v1)
 
 ## Setup
